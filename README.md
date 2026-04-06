@@ -43,3 +43,17 @@ miina-proxy gain
 - Local analytics only at `~/.local/state/miina-proxy/stats.json`
 - `curl`, `wget`, `aws`, `gcloud`, `terraform` are excluded from rewrite
 - Audit with `npm run audit:network`
+
+---
+
+## Acknowledgements
+
+miina-proxy is inspired by [RTK (Rust Token Killer)](https://github.com/rtk-ai/rtk) and its design philosophy of compressing CLI output to reduce LLM token consumption.
+
+Key differences from RTK:
+- **Zero telemetry** — no external communication whatsoever
+- **Zero dependencies** — pure Node.js, no third-party packages
+- **Security-first** — designed for environments where data must never leave the machine
+- Built and audited by [miinAI](https://miinai.com) for safe use in client-facing AI consulting
+
+We respect and appreciate the RTK project's contributions to the AI developer tooling ecosystem.
