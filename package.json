@@ -1,0 +1,18 @@
+{
+  "name": "miina-proxy",
+  "version": "0.1.0",
+  "description": "Local-only Claude Code Bash output compression proxy",
+  "type": "module",
+  "bin": {
+    "miina-proxy": "./bin/miina-proxy.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "audit:network": "./scripts/audit-no-network.sh",
+    "compare:rtk": "node ./scripts/compare-with-rtk.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
