@@ -1,5 +1,6 @@
 import os from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 export function getHomeDir() {
   return process.env.HOME || os.homedir();
@@ -17,5 +18,5 @@ export function getProxyHome() {
 }
 
 export function getProjectRoot() {
-  return path.resolve(path.dirname(new URL(import.meta.url).pathname), "..", "..");
+  return path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 }
